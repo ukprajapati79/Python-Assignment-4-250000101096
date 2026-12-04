@@ -1,5 +1,4 @@
 # Q14: Write a function to find the square and cube of a given number.
-# Assignment 4 - Q14: Find square and cube using functions
 
 def square(number):
     return number ** 2
