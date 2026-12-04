@@ -1,5 +1,5 @@
 # Q17: Write a function to calculate the factorial of a number.
-# Assignment 4 - Q17: Find factorial using a user-defined function
+
 
 def factorial(number):
     result = 1
